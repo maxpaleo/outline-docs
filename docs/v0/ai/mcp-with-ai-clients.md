@@ -7,6 +7,8 @@ Connect Outline MCP once to let Codex, Claude Code, Cursor, or another compatibl
 
 Outline's built-in AI Chat does not need an MCP connection. To use it, [set up AI Chat](/docs/v0/ai/set-up-ai-chat). Follow this guide when connecting an external client.
 
+Using the ChatGPT desktop app? See [Use Outline in ChatGPT](/docs/v0/ai/use-outline-in-chatgpt) for Mac setup and iPhone access.
+
 ## Before you begin
 
 1. Install Outline.
@@ -82,7 +84,7 @@ Claude Desktop supports local MCP servers in its desktop app. For Claude Desktop
 
 Add this entry using your client's MCP settings or configuration file, then restart or reconnect the client. The exact configuration location depends on the client. For Claude Desktop, see [its local MCP guide](https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop).
 
-Outline only copies setup commands. It never changes another app's configuration. The managed executable path stays the same across tools updates. If you previously configured a command inside `Outline Notes.app`, replace it with the copied managed command.
+For manual setup, Outline copies the command and you run it in Terminal or add the executable path to your client’s settings. The managed executable path stays the same across tools updates. If you previously configured a command inside `Outline Notes.app`, replace it with the copied managed command.
 
 ## Check the connection
 

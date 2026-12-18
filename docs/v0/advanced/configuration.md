@@ -5,13 +5,25 @@ updated: 2026-09-01T15:22:41.040Z
 ---
 Every Space contains a `.outline/space.json` file. Outline uses this JSON file to identify the Space and store settings that travel with it.
 
-Most common settings can be changed in **Space selector → Advanced → Space Settings**. Edit `space.json` directly when you need to configure options that are not available in the app.
+For common settings, open the Space selector, open the submenu for your current Space, then choose **Space Settings**. Use `space.json` for options that are unavailable in Settings.
 
-## Before editing the file
+## Edit the file on Mac
 
-Open **Space settings → Resource discovery**, select the actions menu, then select **Show in Finder**. Open `space.json` in a text editor.
+1. Open the **Settings** menu at the bottom of the sidebar and choose **Show Hidden Items**.
+2. Open the `.outline` folder in the sidebar and select `space.json`.
+3. Change the settings you need. Click **Save changes** or press **⌘S** to apply them.
 
-Keep the file as valid JSON and preserve fields you are not changing. Outline detects saved changes automatically. If the file becomes invalid, Outline shows a recovery notice so you can reveal the file or restore the last valid configuration.
+Outline checks that the file is valid JSON and that the settings are valid for the Space. If there’s a problem, fix the issues shown in the editor and try saving again. Your edits stay in the draft until you save successfully.
+
+If the saved file changes while you have a draft open, choose **Review disk version** to see the saved file. You can keep your draft for the next save or load the saved version.
+
+## Fix an invalid configuration
+
+If Outline shows a recovery notice for your Space, choose **Edit configuration** to open the file directly. Fix the issues and save. You can also choose **Repair configuration** to restore the last valid configuration when one is available.
+
+If you need to open the file outside Outline, use **Show in Finder** in the recovery notice or in the **Resource discovery** actions menu under **Space Settings**.
+
+For more about the source editor, see [Edit code files on Mac](/docs/v0/notes/edit-code-files).
 
 ## Space identity
 

@@ -3,6 +3,7 @@
   "order": [
     "writing-and-formatting",
     "elements",
+    "edit-code-files",
     "edit-images",
     "tables",
     "link-to-notes",
@@ -20,6 +21,7 @@
     "export-a-note-as-a-pdf": "Export a note as a PDF",
     "excalidraw": "Excalidraw",
     "the-menu-bar": "Menu bar",
-    "edit-images": "Edit images"
+    "edit-images": "Edit images",
+    "edit-code-files": "Edit code files"
   }
 }

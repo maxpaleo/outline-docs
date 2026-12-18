@@ -117,11 +117,14 @@ view:
 | MCP Server |  | Completed |  | [[docs/v0/ai/mcp-server]] |  | Public | AI |
 | MCP tools reference | All ten tools in Outline tools 0.0.2+, with inputs, access requirements, examples, text-only writes, revisions, and advisory validation. | Completed |  | [[docs/v0/advanced/mcp-tools-reference]] |  | Public | Advanced |
 | Connect Outline MCP to AI clients | Set up one local Outline MCP connection for Codex, Claude Code, Cursor, Claude Desktop, and other stdio clients. | Completed |  | [[docs/v0/ai/mcp-with-ai-clients]] |  | Public | AI |
+| Use Outline in ChatGPT | Connect the Outline plugin on Mac and use it from an iPhone through a paired Mac. | Completed |  | [[docs/v0/ai/use-outline-in-chatgpt]] |  | Public | AI |
 | Manage MCP access for a Space | Moved to Advanced; essential access-enablement steps remain in the client connection guide. | Completed |  | [[docs/v0/advanced/manage-mcp-access-for-a-space]] |  | Public | Advanced |
 | Troubleshoot Outline MCP | Moved to Advanced; existing troubleshooting and client setup links retained. | Completed |  | [[docs/v0/advanced/troubleshoot-outline-mcp]] |  | Public | Advanced |
+| Edit code files on Mac | Covers supported source files, HTML Preview and Source, autosave, Pro formatting, and protected configuration. Optional screenshot of HTML Source with the sidebar and mode controls visible. | Completed |  | [[docs/v0/notes/edit-code-files]] |  | Public | Notes |
 | Link to notes | Add, open, and manage links to notes in the editor, AI Chat, and tables. | Completed |  | [[docs/v0/notes/link-to-notes]] |  | Public | Notes |
 | iCloud | Learn where Outline stores new and existing Spaces, how `Main` is chosen, and when a Space appears on another Mac. | Completed |  | [[docs/v0/spaces/icloud]] |  | Public | Spaces |
 | Choose where attachments are saved | Moved to Advanced; Settings and space.json methods documented. Capture the Attachments folder field before push. | In Progress |  | [[docs/v0/advanced/choose-where-attachments-are-saved]] |  | Public | Advanced |
+| Pin files to the sidebar | Pin and unpin files on macOS and find hidden or unavailable pins. | Completed |  | [[docs/v0/spaces/pin-files-to-the-sidebar]] |  | Public | Spaces |
 | Hide files and folders from the sidebar | Short Hide/Unhide/Show Hidden Items guide with supplied GIF; exact paths and patterns moved to Advanced. | Completed |  | [[docs/v0/spaces/hide-files-and-folders-from-the-sidebar]] |  | Public | Spaces |
 | Configure a Space with space.json | Configure exact paths, patterns, parent visibility precedence, attachments, resources, chat, agents, and editor settings. | Completed |  | [[docs/v0/advanced/configuration]] |  | Public | Advanced |
 | View and edit note frontmatter | Display, add, edit, validate, and configure YAML frontmatter in a Space. | Completed |  | [[docs/v0/advanced/view-and-edit-note-frontmatter]] |  | Public | Advanced |

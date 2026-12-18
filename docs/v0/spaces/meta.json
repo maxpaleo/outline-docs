@@ -4,12 +4,14 @@
     "create-and-manage-spaces",
     "icloud",
     "lock-and-unlock-notes",
+    "pin-files-to-the-sidebar",
     "hide-files-and-folders-from-the-sidebar"
   ],
   "labels": {
     "create-and-manage-spaces": "Spaces",
     "icloud": "iCloud",
     "lock-and-unlock-notes": "Locking notes",
+    "pin-files-to-the-sidebar": "Pin files",
     "hide-files-and-folders-from-the-sidebar": "Hide files and folders"
   }
 }

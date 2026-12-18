@@ -11,7 +11,17 @@ Open **Settings > AI > Outline tools** in Outline. Select **Install Outline tool
 
 If your client uses an old command pointing inside the app bundle, install the tools, then replace its setup with the command copied from the tools menu. The managed command works independently of the app bundle location.
 
+## Outline is missing in ChatGPT
+
+Make sure ChatGPT for Mac is up to date. In Outline, go to **Settings → AI → Outline tools** and click **Open ChatGPT Plugin**. Click **Connect** if prompted. If Outline is missing when you type `@` in a new local chat, restart ChatGPT and try again.
+
+If Outline says it couldn’t register the marketplace or Outline still doesn’t appear, open **Can’t find Outline or seeing duplicate tools?** below the button and select **Copy marketplace command**. Run the copied command in Terminal with the Codex CLI, then restart ChatGPT. Open the plugin again and click **Connect** if prompted. If your workspace blocks plugins, ask your workspace admin.
+
+If you see the same tools twice and also have a manual Codex MCP connection, first confirm the plugin works. Then disable the manual `outline` MCP server in Codex and start a new chat. [Use Outline in ChatGPT](/docs/v0/ai/use-outline-in-chatgpt)
+
 ## The client cannot connect
+
+If you set up the MCP connection manually, check the client’s configuration.
 
 1. Open **Settings &gt; AI** in Outline.
 2. Under **Outline tools**, open the menu and copy the setup command for Codex or Claude Code. Run it, or update your client's MCP configuration with the executable path in that command.

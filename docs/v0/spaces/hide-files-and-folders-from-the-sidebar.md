@@ -16,6 +16,8 @@ Hide a file or folder to clear it from your sidebar while keeping it available i
 2. Right-click a hidden item and select **Unhide** to show it normally.
 3. Select **Hide Hidden Items** when you want to stop displaying other hidden items.
 
+If a file is pinned when you hide it, its pin is saved. **Show Hidden Items** reveals it again under **Pinned**.
+
 <!-- outline:block id="youtube_f3bf4431-b29" type="youtube" version="1" src="https://www.youtube.com/watch?v=4ausRrCcp6I" title="Watch — youtube.com" -->
 [Watch — youtube.com](https://www.youtube.com/watch?v=4ausRrCcp6I)
 <!-- /outline:block -->

@@ -106,4 +106,5 @@ Embed a YouTube video in the note.
 # Related articles
 
 - [Writing and formatting](</docs/v0/notes/writing-and-formatting>)
+- [Edit standalone code and HTML files](/docs/v0/notes/edit-code-files)
 

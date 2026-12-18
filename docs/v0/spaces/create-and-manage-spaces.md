@@ -34,5 +34,6 @@ Select the current Space name at the top of the sidebar, then select another Spa
 
 - [Lock and unlock notes](</docs/v0/spaces/lock-and-unlock-notes>)
 - [Choose where attachments are saved](</docs/v0/advanced/choose-where-attachments-are-saved>)
+- [Pin files to the sidebar](/docs/v0/spaces/pin-files-to-the-sidebar)
 - [Hide files and folders from the sidebar](</docs/v0/spaces/hide-files-and-folders-from-the-sidebar>)
 
